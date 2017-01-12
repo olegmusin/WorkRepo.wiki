@@ -1,1 +1,1 @@
-![](http://i.imgur.com/JN2i0oq.png)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIfFA1Kmtc1iZyidWRwHb6cEOGHaJkec7q8tNvVP7MSjWoiVfh)
