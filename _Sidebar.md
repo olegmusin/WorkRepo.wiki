@@ -1,1 +1,1 @@
-![](https://www.visualstudio.com/downloads/)
+https://www.visualstudio.com/downloads/
